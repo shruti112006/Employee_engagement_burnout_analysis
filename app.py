@@ -1,8 +1,4 @@
-"""Streamlit frontend. Run:  streamlit run app.py
 
-Reads only the KPI dataset contract from src/kpis.py, so it can be developed
-in parallel with the Day 3 analysis work.
-"""
 import sys
 from pathlib import Path
 
